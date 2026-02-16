@@ -7,7 +7,7 @@ setup(
     name="codebase-health-score",
     version="1.0.0",
     author="Glue",
-    author_email="hello@glue.tools",
+    author_email="hello@getglueapp.com",
     description="Calculate a health score for any Git repository",
     long_description=long_description,
     long_description_content_type="text/markdown",

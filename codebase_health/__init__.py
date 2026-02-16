@@ -8,7 +8,7 @@ test presence, and contributor bus factor.
 
 __version__ = "1.0.0"
 __author__ = "Glue"
-__author_email__ = "hello@glue.tools"
+__author_email__ = "hello@getglueapp.com"
 __license__ = "MIT"
 
 from codebase_health.analyzer import RepositoryAnalyzer
