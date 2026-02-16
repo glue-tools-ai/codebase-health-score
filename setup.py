@@ -11,7 +11,7 @@ setup(
     description="Calculate a health score for any Git repository",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/glue-ai/codebase-health-score",
+    url="https://github.com/glue-tools-ai/codebase-health-score",
     packages=find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",
@@ -25,7 +25,6 @@ setup(
         "Development Status :: 4 - Beta",
         "Intended Audience :: Developers",
         "Topic :: Software Development :: Libraries :: Python Modules",
-        "Topic :: System :: Version Control :: Git",
     ],
     python_requires=">=3.8",
     install_requires=[
