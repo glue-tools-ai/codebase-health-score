@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codebase-health-score"
+version = "1.0.0"
+description = "Calculate a health score for any Git repository"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Glue", email = "hello@glue.tools"}
+]
+keywords = ["git", "repository", "analysis", "health", "metrics", "code-quality"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Version Control :: Git",
+]
+
+dependencies = [
+    "GitPython>=3.1.0",
+    "click>=8.0.0",
+    "rich>=10.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/glue-ai/codebase-health-score"
+Repository = "https://github.com/glue-ai/codebase-health-score.git"
+Issues = "https://github.com/glue-ai/codebase-health-score/issues"
+
+[project.scripts]
+codebase-health = "codebase_health.cli:main"
